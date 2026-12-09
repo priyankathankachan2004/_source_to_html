@@ -1,0 +1,44 @@
+body {
+    background-color: #f4f6f9;
+    color: #111827;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 15px;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+pre {
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 18px;
+    overflow-x: auto;
+}
+
+.reserved_key {
+    color: #1d4ed8;       /* Blue - int, return, for, if etc. */
+    font-weight: bold;
+}
+
+.numeric_constant {
+    color: #c2410c;       /* Deep orange - numbers */
+    font-weight: 600;
+}
+
+.string {
+    color: #15803d;       /* Green - strings & chars */
+}
+
+.comment {
+    color: #6b7280;       /* Grey italic - comments */
+    font-style: italic;
+}
+
+.preprocess_dir {
+    color: #7e22ce;       /* Purple - #include, #define */
+    font-weight: 600;
+}
+
+.header_file {
+    color: #b45309;       /* Amber/brown - <stdio.h> */
+}

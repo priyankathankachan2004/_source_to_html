@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>s2html</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="styles.css">
+<style>body {background-color : lightgrey;}</style>
+</head>
+<body>
+<pre>
+<span class="preprocess_dir">#nclude</span> <span class="header_file">&lt;stdio.h&gt;</span>
+
+<span class="comment">/* Demo C program for testing Source-to-HTML */</span>
+<span class="reserved_key">int</span> main(<span class="reserved_key">void</span>)
+{
+    <span class="reserved_key">int</span> count = <span class="numeric_constant">10</span>;
+    <span class="reserved_key">float</span> pi = <span class="numeric_constant">3.14f</span>;
+    <span class="reserved_key">char</span> grade = <span class="string">'A'</span>;
+    <span class="reserved_key">const</span> <span class="reserved_key">char</span> *msg = <span class="string">&quot;Hello &lt;world&gt; &amp; \&quot;friends\&quot;&quot;</span>;
+
+    <span class="comment">// Single line comment test</span>
+    <span class="reserved_key">for</span> (<span class="reserved_key">int</span> i = <span class="numeric_constant">0</span>; i &lt; count; i++) {
+        <span class="reserved_key">if</span> (i == <span class="numeric_constant">5</span>) {
+            printf(<span class="string">&quot;%s - %.2f - %c\n&quot;</span>, msg, pi, grade);
+        }
+    }
+
+    <span class="comment">/*
+       Multi-line comment test
+       Line 2 of multi-line comment
+    */</span>
+    <span class="reserved_key">return</span> <span class="numeric_constant">0</span>;
+}
+
+</pre>
+</body>
+</html>
